@@ -1,0 +1,949 @@
+{
+  "designs": [
+    {
+      "id": "design-01",
+      "project": "p-gallery",
+      "file": "images/design-01.jpg",
+      "ar": "كل لحظة حلوة تبدأ بفنجان",
+      "en": "Every sweet moment starts with a cup"
+    },
+    {
+      "id": "design-02",
+      "project": "p-gallery",
+      "file": "images/design-02.jpg",
+      "ar": "لحظتك بطعم مختلف",
+      "en": "Your moment, with a different taste"
+    },
+    {
+      "id": "design-03",
+      "project": "p-gallery",
+      "file": "images/design-03.jpg",
+      "ar": "من أجود الحبوب تبدأ الحكاية",
+      "en": "From the freshest beans, the story begins"
+    },
+    {
+      "id": "design-04",
+      "project": "p-gallery",
+      "file": "images/design-04.jpg",
+      "ar": "جاليري معاك بكل مشوار",
+      "en": "Gallery with you on every ride"
+    },
+    {
+      "id": "design-05",
+      "project": "p-gallery",
+      "file": "images/design-05.jpg",
+      "ar": "ذوقك يستحق الأفضل",
+      "en": "Your taste deserves the best"
+    },
+    {
+      "id": "design-06",
+      "project": "p-gallery",
+      "file": "images/design-06.jpg",
+      "ar": "من أصالة الضيافة لكل لحظة",
+      "en": "From authentic hospitality to every moment"
+    },
+    {
+      "id": "design-07",
+      "project": "p-acai",
+      "file": "images/design-07.jpg",
+      "ar": "حملة التوصيل · توصيل لجميع أنحاء المملكة",
+      "en": "Delivery campaign · Kingdom-wide"
+    },
+    {
+      "id": "design-08",
+      "project": "p-acai",
+      "file": "images/design-08.jpg",
+      "ar": "إعلان الافتتاح · لحظة برودة بطعم ولّا أروع",
+      "en": "Launch ad · A cool moment like no other"
+    },
+    {
+      "id": "design-09",
+      "project": "p-acai",
+      "file": "images/design-09.jpg",
+      "ar": "طعم مره فيبال",
+      "en": "A taste to talk about"
+    },
+    {
+      "id": "design-10",
+      "project": "p-acai",
+      "file": "images/design-10.jpg",
+      "ar": "طعم يجمع العيلة",
+      "en": "A taste that brings family together"
+    },
+    {
+      "id": "design-11",
+      "project": "p-acai",
+      "file": "images/design-11.jpg",
+      "ar": "معاك في كل مكان",
+      "en": "With you everywhere"
+    },
+    {
+      "id": "design-12",
+      "project": "p-acai",
+      "file": "images/design-12.jpg",
+      "ar": "عيد أضحى سعيد",
+      "en": "Eid Adha special"
+    },
+    {
+      "id": "design-13",
+      "project": "p-acai",
+      "file": "images/design-13.jpg",
+      "ar": "قبل ما تخلص تكون عندك",
+      "en": "Delivered before you run out"
+    },
+    {
+      "id": "design-14",
+      "project": "p-acai",
+      "file": "images/design-14.jpg",
+      "ar": "أفضل خفيف",
+      "en": "The best light treat"
+    },
+    {
+      "id": "design-15",
+      "project": "p-sushi",
+      "file": "images/design-15.jpg",
+      "ar": "رواج كفاية",
+      "en": "Craving, more than enough"
+    },
+    {
+      "id": "design-16",
+      "project": "p-sushi",
+      "file": "images/design-16.jpg",
+      "ar": "طبق بيتكلم عن نفسه",
+      "en": "A dish that speaks for itself"
+    },
+    {
+      "id": "design-17",
+      "project": "p-sushi",
+      "file": "images/design-17.jpg",
+      "ar": "أول مرة في مصر",
+      "en": "First time in Egypt"
+    },
+    {
+      "id": "design-18",
+      "project": "p-sushi",
+      "file": "images/design-18.jpg",
+      "ar": "خصم 50% لفترة محدودة",
+      "en": "50% off for a limited time"
+    },
+    {
+      "id": "design-19",
+      "project": "p-sushi",
+      "file": "images/design-19.jpg",
+      "ar": "كل قضمة تحكي قصة",
+      "en": "Every bite tells a story"
+    },
+    {
+      "id": "design-20",
+      "project": "p-sushi",
+      "file": "images/design-20.jpg",
+      "ar": "سوشي تايم يبدأ من ضغطة",
+      "en": "Sushi time starts with one tap"
+    },
+    {
+      "id": "design-21",
+      "project": "p-cars",
+      "file": "images/design-21.jpg",
+      "ar": "سيب عربيتك تستاهل أكتر",
+      "en": "Give your car the care it deserves"
+    },
+    {
+      "id": "design-22",
+      "project": "p-cars",
+      "file": "images/design-22.jpg",
+      "ar": "عرض مايتفوت · 50%",
+      "en": "An offer not to miss · 50%"
+    },
+    {
+      "id": "design-23",
+      "project": "p-cars",
+      "file": "images/design-23.jpg",
+      "ar": "رجع سيارتك كأنها جديدة",
+      "en": "Brings your car back like new"
+    },
+    {
+      "id": "design-24",
+      "project": "p-cars",
+      "file": "images/design-24.jpg",
+      "ar": "ثقة عملائنا تتكلم",
+      "en": "Our clients' trust speaks"
+    },
+    {
+      "id": "design-25",
+      "project": "p-cars",
+      "file": "images/design-25.jpg",
+      "ar": "عميلنا قال: حسيت رجعت أركب سيارة جديدة",
+      "en": "Our client said: it felt like a new car"
+    },
+    {
+      "id": "design-26",
+      "project": "p-cars",
+      "file": "images/design-26.jpg",
+      "ar": "عيد أضحى مبارك",
+      "en": "Eid Adha greeting"
+    },
+    {
+      "id": "design-27",
+      "project": "p-cars",
+      "file": "images/design-27.jpg",
+      "ar": "سامح العافية وارتاح",
+      "en": "Leave the hassle to us and relax"
+    },
+    {
+      "id": "design-28",
+      "project": "p-cars",
+      "file": "images/design-28.jpg",
+      "ar": "انسي هم التأخير",
+      "en": "Forget the wait"
+    },
+    {
+      "id": "design-29",
+      "project": "p-beauty",
+      "file": "images/design-29.jpg",
+      "ar": "باقة بيوتي وايز · دهون البطن والخواصر 5999 درهم",
+      "en": "Beauty Wise package · belly & waist fat AED 5,999"
+    },
+    {
+      "id": "design-30",
+      "project": "p-beauty",
+      "file": "images/design-30.jpg",
+      "ar": "باقة بيوتي وايز · جلسة أوبراليفت بطن وخواصر 5999 درهم",
+      "en": "Beauty Wise package · Opralift belly & waist session AED 5,999"
+    },
+    {
+      "id": "design-31",
+      "project": "p-beauty",
+      "file": "images/design-31.jpg",
+      "ar": "باقة بيوتي وايز · دهون البطن والخواصر",
+      "en": "Beauty Wise package · belly & waist fat removal"
+    },
+    {
+      "id": "design-32",
+      "project": "p-beauty",
+      "file": "images/design-32.jpg",
+      "ar": "تحديد اللحية بالليزر · 99 درهم",
+      "en": "Beard shaping laser · AED 99"
+    },
+    {
+      "id": "design-33",
+      "project": "p-beauty",
+      "file": "images/design-33.jpg",
+      "ar": "عرض العناية · هيدرافيشل ونضارة وديرمابن 299 درهم",
+      "en": "Skin offer · HydraFacial, glow & Dermapen AED 299"
+    },
+    {
+      "id": "design-34",
+      "project": "p-beauty",
+      "file": "images/design-34.jpg",
+      "ar": "عرض 3 في 1 جلو · 299 درهم",
+      "en": "3-in-1 Glow offer · AED 299"
+    },
+    {
+      "id": "design-35",
+      "project": "p-beauty",
+      "file": "images/design-35.jpg",
+      "ar": "عرض جلسة الحجامة · 149 درهم",
+      "en": "Cupping session offer · AED 149"
+    },
+    {
+      "id": "design-36",
+      "project": "p-beauty",
+      "file": "images/design-36.jpg",
+      "ar": "أيام السنة للحجامة · جمادى الأولى 1448",
+      "en": "Prophetic cupping days · Jumada Al-Awwal 1448"
+    },
+    {
+      "id": "design-37",
+      "project": "p-beauty",
+      "file": "images/design-37.jpg",
+      "ar": "تذكير بمواعيد الحجامة · جمادى الأولى 1448",
+      "en": "Cupping days reminder · Jumada Al-Awwal 1448"
+    },
+    {
+      "id": "design-38",
+      "project": "p-carousels",
+      "file": "images/design-38.jpg",
+      "ar": "اليوم العالمي للقلب · 5 عادات لصحة قلبك",
+      "en": "World Heart Day · 5 habits for a healthy heart"
+    },
+    {
+      "id": "design-39",
+      "project": "p-carousels",
+      "file": "images/design-39.jpg",
+      "ar": "تحرّك أكثر",
+      "en": "Move more"
+    },
+    {
+      "id": "design-40",
+      "project": "p-carousels",
+      "file": "images/design-40.jpg",
+      "ar": "اهتم بأكلك",
+      "en": "Watch your diet"
+    },
+    {
+      "id": "design-41",
+      "project": "p-carousels",
+      "file": "images/design-41.jpg",
+      "ar": "حافظ على وزن صحي",
+      "en": "Keep a healthy weight"
+    },
+    {
+      "id": "design-42",
+      "project": "p-carousels",
+      "file": "images/design-42.jpg",
+      "ar": "اهتم بنومك",
+      "en": "Care for your sleep"
+    },
+    {
+      "id": "design-43",
+      "project": "p-carousels",
+      "file": "images/design-43.jpg",
+      "ar": "تابع أرقام صحتك بانتظام",
+      "en": "Track your health numbers"
+    },
+    {
+      "id": "design-44",
+      "project": "p-carousels",
+      "file": "images/design-44.jpg",
+      "ar": "ابدأ بخطوة تناسب صحتك",
+      "en": "Start with a step that fits your health"
+    },
+    {
+      "id": "design-45",
+      "project": "p-carousels",
+      "file": "images/design-45.jpg",
+      "ar": "حلول إنقاص الوزن · أوبراليفت وبيوتي وايز بلس",
+      "en": "Weight-loss solutions · Opralift & Beauty Wise Plus"
+    },
+    {
+      "id": "design-46",
+      "project": "p-carousels",
+      "file": "images/design-46.jpg",
+      "ar": "3 حقائق عن الحجامة",
+      "en": "3 facts about cupping"
+    },
+    {
+      "id": "design-47",
+      "project": "p-carousels",
+      "file": "images/design-47.jpg",
+      "ar": "الحجامة مش بس لعلاج الألم",
+      "en": "Cupping isn't only for pain relief"
+    },
+    {
+      "id": "design-48",
+      "project": "p-carousels",
+      "file": "images/design-48.jpg",
+      "ar": "نقاط الحجامة تختلف حسب الحالة",
+      "en": "Cupping points vary by case"
+    },
+    {
+      "id": "design-49",
+      "project": "p-carousels",
+      "file": "images/design-49.jpg",
+      "ar": "كمية الدم مو مقياس لنجاح الجلسة",
+      "en": "Blood amount doesn't determine session success"
+    },
+    {
+      "id": "design-50",
+      "project": "p-carousels",
+      "file": "images/design-50.jpg",
+      "ar": "عرفت هالمعلومات من قبل؟ شاركنا رأيك",
+      "en": "Did you know these facts? Share your thoughts"
+    },
+    {
+      "id": "design-51",
+      "project": "p-carousels",
+      "file": "images/design-51.jpg",
+      "ar": "هل جسمك يعطيك إشارات وأنت تتجاهلها؟",
+      "en": "Is your body sending signals you're ignoring?"
+    },
+    {
+      "id": "design-52",
+      "project": "p-carousels",
+      "file": "images/design-52.jpg",
+      "ar": "تصحى من النوم ولسه تعبان؟",
+      "en": "Wake up still feeling tired?"
+    },
+    {
+      "id": "design-53",
+      "project": "p-carousels",
+      "file": "images/design-53.jpg",
+      "ar": "تركيزك مو مثل قبل؟",
+      "en": "Is your focus not what it used to be?"
+    },
+    {
+      "id": "design-54",
+      "project": "p-carousels",
+      "file": "images/design-54.jpg",
+      "ar": "جسمك دايماً مشدود؟",
+      "en": "Does your body always feel tense?"
+    },
+    {
+      "id": "design-55",
+      "project": "p-carousels",
+      "file": "images/design-55.jpg",
+      "ar": "اسمع إشارات جسمك · احجز استشارتك",
+      "en": "Listen to your body's signals · book your consultation"
+    },
+    {
+      "id": "design-56",
+      "project": "p-carousels",
+      "file": "images/design-56.jpg",
+      "ar": "اليوم العالمي للشباب · 18 أغسطس",
+      "en": "International Youth Day · August 18"
+    },
+    {
+      "id": "design-57",
+      "project": "p-carousels",
+      "file": "images/design-57.jpg",
+      "ar": "جسم صحي مع بيوتي وايز بلس",
+      "en": "A healthy body with Beauty Wise Plus"
+    },
+    {
+      "id": "design-58",
+      "project": "p-carousels",
+      "file": "images/design-58.jpg",
+      "ar": "البشرة الصحية أفضل إكسسوار",
+      "en": "Healthy skin is the best accessory"
+    },
+    {
+      "id": "design-59",
+      "project": "p-carousels",
+      "file": "images/design-59.jpg",
+      "ar": "فينير الأسنان · ابتسامة واثقة",
+      "en": "Dental veneers · a confident smile"
+    },
+    {
+      "id": "design-60",
+      "project": "p-carousels",
+      "file": "images/design-60.jpg",
+      "ar": "الحجامة · جسمك يحتاج إلى راحة",
+      "en": "Cupping · your body needs rest"
+    },
+    {
+      "id": "design-61",
+      "project": "p-carousels",
+      "file": "images/design-61.jpg",
+      "ar": "الشباب الحقيقي يبدأ من العناية",
+      "en": "True youth starts with care"
+    },
+    {
+      "id": "design-62",
+      "project": "p-carousels",
+      "file": "images/design-62.jpg",
+      "ar": "أفضل وقت للاهتمام بنفسك · استشارة مجانية",
+      "en": "The best time to care for yourself · free consultation"
+    },
+    {
+      "id": "design-63",
+      "project": "p-carousels",
+      "file": "images/design-63.jpg",
+      "ar": "ليزر الوجه · 4 جلسات 200 درهم",
+      "en": "Face laser · 4 sessions AED 200"
+    },
+    {
+      "id": "design-64",
+      "project": "p-carousels",
+      "file": "images/design-64.jpg",
+      "ar": "ليزر الرجلين · 4 جلسات 380 درهم",
+      "en": "Full-legs laser · 4 sessions AED 380"
+    },
+    {
+      "id": "design-65",
+      "project": "p-carousels",
+      "file": "images/design-65.jpg",
+      "ar": "ليزر الإبط · 4 جلسات 200 درهم",
+      "en": "Underarm laser · 4 sessions AED 200"
+    },
+    {
+      "id": "design-66",
+      "project": "p-carousels",
+      "file": "images/design-66.jpg",
+      "ar": "ليزر الذراعين · 4 جلسات 380 درهم",
+      "en": "Arms laser · 4 sessions AED 380"
+    },
+    {
+      "id": "design-67",
+      "project": "p-carousels",
+      "file": "images/design-67.jpg",
+      "ar": "بلاك فرايدي · 6 خدمات بـ 999 درهم",
+      "en": "Black Friday · 6 services for AED 999"
+    },
+    {
+      "id": "design-68",
+      "project": "p-carousels",
+      "file": "images/design-68.jpg",
+      "ar": "بلاك فرايدي · 7 خدمات بـ 1555 درهم",
+      "en": "Black Friday · 7 services for AED 1,555"
+    },
+    {
+      "id": "design-69",
+      "project": "p-carousels",
+      "file": "images/design-69.jpg",
+      "ar": "بلاك فرايدي · وجه كامل + سكين بوستر 525 درهم",
+      "en": "Black Friday · full face + skin booster AED 525"
+    },
+    {
+      "id": "design-70",
+      "project": "p-carousels",
+      "file": "images/design-70.jpg",
+      "ar": "بلاك فرايدي · عروض سكلبترا من 799 إلى 1099 درهم",
+      "en": "Black Friday · Sculptra offers AED 799-1,099"
+    },
+    {
+      "id": "design-71",
+      "project": "p-carousels",
+      "file": "images/design-71.jpg",
+      "ar": "العيد الوطني · باقة 1500 درهم",
+      "en": "National Day · AED 1,500 package"
+    },
+    {
+      "id": "design-72",
+      "project": "p-carousels",
+      "file": "images/design-72.jpg",
+      "ar": "عروض العيد الوطني · قائمة الأسعار",
+      "en": "National Day offers · price list"
+    },
+    {
+      "id": "design-73",
+      "project": "p-carousels",
+      "file": "images/design-73.jpg",
+      "ar": "العيد الوطني · تنظيف أسنان 89 درهم",
+      "en": "National Day · teeth cleaning AED 89"
+    },
+    {
+      "id": "design-74",
+      "project": "p-carousels",
+      "file": "images/design-74.jpg",
+      "ar": "العيد الوطني · فيلر وبوتوكس 999 درهم",
+      "en": "National Day · filler & botox AED 999"
+    },
+    {
+      "id": "design-75",
+      "project": "p-carousels",
+      "file": "images/design-75.jpg",
+      "ar": "إبرة سالمون DNA — النضارة",
+      "en": "Salmon DNA injection — the glow"
+    },
+    {
+      "id": "design-76",
+      "project": "p-carousels",
+      "file": "images/design-76.jpg",
+      "ar": "جددي بشرتك وأبرزي جمالها",
+      "en": "Renew your skin, highlight your beauty"
+    },
+    {
+      "id": "design-77",
+      "project": "p-carousels",
+      "file": "images/design-77.jpg",
+      "ar": "إبرة بيوتي وايز للنضارة",
+      "en": "Beauty Wise injection for glow"
+    },
+    {
+      "id": "design-78",
+      "project": "p-carousels",
+      "file": "images/design-78.jpg",
+      "ar": "ديرما بن — سر البشرة الناعمة",
+      "en": "Derma Pen — the secret of smooth skin"
+    },
+    {
+      "id": "design-79",
+      "project": "p-carousels",
+      "file": "images/design-79.jpg",
+      "ar": "ديرما بن — إشراقة طبيعية",
+      "en": "Derma Pen — a natural glow"
+    },
+    {
+      "id": "design-80",
+      "project": "p-carousels",
+      "file": "images/design-80.jpg",
+      "ar": "زراعة ألمانية بضمان مدى الحياة",
+      "en": "German implants, lifetime guarantee"
+    },
+    {
+      "id": "design-81",
+      "project": "p-carousels",
+      "file": "images/design-81.jpg",
+      "ar": "الحل الدائم لفقدان الأسنان",
+      "en": "The permanent solution to tooth loss"
+    },
+    {
+      "id": "design-82",
+      "project": "p-carousels",
+      "file": "images/design-82.jpg",
+      "ar": "السن 1800 درهم · الفك كامل 11500 درهم",
+      "en": "Per tooth AED 1,800 · full jaw AED 11,500"
+    },
+    {
+      "id": "design-83",
+      "project": "p-carousels",
+      "file": "images/design-83.jpg",
+      "ar": "الفك كامل — زراعة ألمانية",
+      "en": "Full jaw — German implants"
+    },
+    {
+      "id": "design-84",
+      "project": "p-carousels",
+      "file": "images/design-84.jpg",
+      "ar": "الحل الدائم بانتظارك",
+      "en": "The permanent solution awaits you"
+    },
+    {
+      "id": "design-85",
+      "project": "p-carousels",
+      "file": "images/design-85.jpg",
+      "ar": "الزراعة الألمانية — سن كامل",
+      "en": "German implant — full tooth"
+    },
+    {
+      "id": "design-86",
+      "project": "p-carousels",
+      "file": "images/design-86.jpg",
+      "ar": "زرعة + تاج 1800 درهم",
+      "en": "Implant + crown, AED 1,800"
+    },
+    {
+      "id": "design-87",
+      "project": "p-carousels",
+      "file": "images/design-87.jpg",
+      "ar": "ضمان مدى الحياة على الزراعة",
+      "en": "Lifetime guarantee on implants"
+    },
+    {
+      "id": "design-88",
+      "project": "p-carousels",
+      "file": "images/design-88.jpg",
+      "ar": "زراعة + تاج مجاناً · 1500 درهم",
+      "en": "Implant + free crown · AED 1,500"
+    },
+    {
+      "id": "design-89",
+      "project": "p-carousels",
+      "file": "images/design-89.jpg",
+      "ar": "زراعة + تاج مجاناً · 1500 درهم",
+      "en": "Implant + free crown · AED 1,500"
+    },
+    {
+      "id": "design-90",
+      "project": "p-carousels",
+      "file": "images/design-90.jpg",
+      "ar": "زراعة + تاج مجاناً · 1500 درهم",
+      "en": "Implant + free crown · AED 1,500"
+    },
+    {
+      "id": "design-91",
+      "project": "p-carousels",
+      "file": "images/design-91.jpg",
+      "ar": "زراعة + تاج مجاناً · 1500 درهم",
+      "en": "Implant + free crown · AED 1,500"
+    },
+    {
+      "id": "design-92",
+      "project": "p-carousels",
+      "file": "images/design-92.jpg",
+      "ar": "الزراعة الألمانية — سن كامل 1800 درهم",
+      "en": "German implant — full tooth, AED 1,800"
+    },
+    {
+      "id": "design-93",
+      "project": "p-carousels",
+      "file": "images/design-93.jpg",
+      "ar": "زرعة + تاج — سن كامل",
+      "en": "Implant + crown — full tooth"
+    },
+    {
+      "id": "design-94",
+      "project": "p-carousels",
+      "file": "images/design-94.jpg",
+      "ar": "زراعة الفك كامل · 8000 درهم",
+      "en": "Full-jaw implants · AED 8,000"
+    },
+    {
+      "id": "design-95",
+      "project": "p-carousels",
+      "file": "images/design-95.jpg",
+      "ar": "ALL IN 4 · فك كامل 8000 درهم",
+      "en": "ALL IN 4 · full jaw AED 8,000"
+    },
+    {
+      "id": "design-96",
+      "project": "p-carousels",
+      "file": "images/design-96.jpg",
+      "ar": "ALL IN 6 · فك كامل 10000 درهم",
+      "en": "ALL IN 6 · full jaw AED 10,000"
+    },
+    {
+      "id": "design-97",
+      "project": "p-carousels",
+      "file": "images/design-97.jpg",
+      "ar": "زراعة الفك كامل · 10000 درهم",
+      "en": "Full-jaw implants · AED 10,000"
+    }
+  ],
+  "stats": [
+    {
+      "count": 3,
+      "prefix": "+",
+      "ar": "سنوات من الخبرة",
+      "en": "Years of experience"
+    },
+    {
+      "count": 300,
+      "prefix": "+",
+      "ar": "تصميم تم تسليمه",
+      "en": "Designs delivered"
+    },
+    {
+      "count": 97,
+      "prefix": "+",
+      "ar": "تصميم معروض",
+      "en": "Designs showcased"
+    },
+    {
+      "count": 5,
+      "prefix": "",
+      "ar": "براندات عملت معها",
+      "en": "Brands worked with"
+    },
+    {
+      "count": 2,
+      "prefix": "",
+      "ar": "أسواق — مصر والخليج",
+      "en": "Markets — Egypt & Gulf"
+    }
+  ],
+  "pricing": {
+    "egp": [
+      {
+        "name_ar": "الأساسية",
+        "name_en": "Standard",
+        "price": "5,000",
+        "unit_ar": "ج.م / شهر",
+        "unit_en": "EGP / month",
+        "pop": false,
+        "features": [
+          {
+            "ar": "9 تصميمات سوشيال ميديا (بوست أو ستوري)",
+            "en": "9 social media designs (posts or stories)"
+          },
+          {
+            "ar": "تعديل واحد فقط لكل تصميم · أي تعديل إضافي برسوم",
+            "en": "1 revision only per design · extra revisions for a fee"
+          },
+          {
+            "ar": "ملفات نهائية بجودة عالية جاهزة للنشر",
+            "en": "High-quality final files, ready to post"
+          }
+        ],
+        "cta_ar": "اطلب الباقة",
+        "cta_en": "Order this package",
+        "wa": "أهلا أحمد، مهتم بباقة الأساسية الشهرية"
+      },
+      {
+        "name_ar": "النمو",
+        "name_en": "Growth",
+        "price": "7,500",
+        "unit_ar": "ج.م / شهر",
+        "unit_en": "EGP / month",
+        "pop": true,
+        "features": [
+          {
+            "ar": "15 تصميم سوشيال ميديا (بوست أو ستوري)",
+            "en": "15 social media designs (posts or stories)"
+          },
+          {
+            "ar": "تعديلان لكل تصميم · أي تعديل إضافي برسوم",
+            "en": "2 revisions per design · extra revisions for a fee"
+          },
+          {
+            "ar": "أولوية في جدول التنفيذ",
+            "en": "Priority in the production queue"
+          }
+        ],
+        "cta_ar": "اطلب الباقة",
+        "cta_en": "Order this package",
+        "wa": "أهلا أحمد، مهتم بباقة النمو الشهرية"
+      },
+      {
+        "name_ar": "المتكاملة",
+        "name_en": "Advanced",
+        "price": "10,500",
+        "unit_ar": "ج.م / شهر",
+        "unit_en": "EGP / month",
+        "pop": false,
+        "features": [
+          {
+            "ar": "22 تصميم سوشيال ميديا (بوست أو ستوري)",
+            "en": "22 social media designs (posts or stories)"
+          },
+          {
+            "ar": "تعديلان لكل تصميم · أي تعديل إضافي برسوم",
+            "en": "2 revisions per design · extra revisions for a fee"
+          },
+          {
+            "ar": "جودة 4K",
+            "en": "4K quality"
+          }
+        ],
+        "cta_ar": "اطلب الباقة",
+        "cta_en": "Order this package",
+        "wa": "أهلا أحمد، مهتم بالباقة المتكاملة"
+      }
+    ],
+    "usd": [
+      {
+        "name_ar": "الأساسية",
+        "name_en": "Standard",
+        "price": "$250",
+        "unit_ar": "/ شهر",
+        "unit_en": "/ month",
+        "pop": false,
+        "features": [
+          {
+            "ar": "9 تصميمات سوشيال ميديا (بوست أو ستوري)",
+            "en": "9 social media designs (posts or stories)"
+          },
+          {
+            "ar": "تعديل واحد فقط لكل تصميم · أي تعديل إضافي برسوم",
+            "en": "1 revision only per design · extra revisions for a fee"
+          },
+          {
+            "ar": "ملفات نهائية بجودة عالية جاهزة للنشر",
+            "en": "High-quality final files, ready to post"
+          }
+        ],
+        "cta_ar": "اطلب الباقة",
+        "cta_en": "Order this package",
+        "wa": "Hi Ahmed, I'm interested in the Standard Monthly package"
+      },
+      {
+        "name_ar": "النمو",
+        "name_en": "Growth",
+        "price": "$375",
+        "unit_ar": "/ شهر",
+        "unit_en": "/ month",
+        "pop": true,
+        "features": [
+          {
+            "ar": "15 تصميم سوشيال ميديا (بوست أو ستوري)",
+            "en": "15 social media designs (posts or stories)"
+          },
+          {
+            "ar": "تعديلان لكل تصميم · أي تعديل إضافي برسوم",
+            "en": "2 revisions per design · extra revisions for a fee"
+          },
+          {
+            "ar": "أولوية في جدول التنفيذ",
+            "en": "Priority in the production queue"
+          }
+        ],
+        "cta_ar": "اطلب الباقة",
+        "cta_en": "Order this package",
+        "wa": "Hi Ahmed, I'm interested in the Growth Monthly package"
+      },
+      {
+        "name_ar": "المتكاملة",
+        "name_en": "Advanced",
+        "price": "$525",
+        "unit_ar": "/ شهر",
+        "unit_en": "/ month",
+        "pop": false,
+        "features": [
+          {
+            "ar": "22 تصميم سوشيال ميديا (بوست أو ستوري)",
+            "en": "22 social media designs (posts or stories)"
+          },
+          {
+            "ar": "تعديلان لكل تصميم · أي تعديل إضافي برسوم",
+            "en": "2 revisions per design · extra revisions for a fee"
+          },
+          {
+            "ar": "جودة 4K",
+            "en": "4K quality"
+          }
+        ],
+        "cta_ar": "اطلب الباقة",
+        "cta_en": "Order this package",
+        "wa": "Hi Ahmed, I'm interested in the Advanced Monthly package"
+      }
+    ]
+  },
+  "texts": {
+    "hero.l1": {
+      "ar": "تصميم يليق",
+      "en": "Design worthy"
+    },
+    "hero.l2": {
+      "ar": "ببراندك",
+      "en": "of your brand"
+    },
+    "hero.sub": {
+      "ar": "أحمد محمد — من الفكرة والكوبي لحد التنفيذ النهائي. بشتغل مع براندات في مصر والخليج.",
+      "en": "Ahmed Mohamed — from concept and copy to final delivery. Working with brands across Egypt and the Gulf."
+    },
+    "why.c1.h": {
+      "ar": "جودة عالية وسعر عادل",
+      "en": "High quality, fair price"
+    },
+    "why.c1.p": {
+      "ar": "أسعار معلنة وباقات واضحة المحتوى، فتعرف بالضبط ما تحصل عليه مقابل ما تدفعه، دون مفاجآت أو تكاليف خفية.",
+      "en": "Published prices and clearly defined packages, so you know exactly what you get for what you pay. No surprises, no hidden costs."
+    },
+    "why.c2.h": {
+      "ar": "فكرة وكتابة وتصميم",
+      "en": "Concept + copy + design"
+    },
+    "why.c2.p": {
+      "ar": "كل تصميم يبدأ من هدف واضح: ما رسالة البراند ومن يخاطب؟ ثم تُبنى الفكرة والنص والتصميم من يد واحدة، فتخرج الرسالة متسقة من أول سطر إلى آخر بكسل.",
+      "en": "Every design starts from a clear goal: what is the brand's message and who is it speaking to? Concept, copy and design then come from one hand, so the message stays coherent from first line to last pixel."
+    },
+    "why.c3.h": {
+      "ar": "تواصل مباشر مع المصمم",
+      "en": "A direct line to the designer"
+    },
+    "why.c3.p": {
+      "ar": "تتحدث مع من ينفذ العمل مباشرة، فتصل ملاحظاتك كما هي دون وسطاء، وتُبنى التعديلات على فهم كامل للهدف، لا على نقاط منقولة بين أطراف متعددة.",
+      "en": "You speak directly with the person doing the work. Your feedback arrives unfiltered, and revisions are built on a full understanding of the goal, not notes passed between middlemen."
+    },
+    "why.c4.h": {
+      "ar": "فهم عميق لجمهور مصر والخليج",
+      "en": "I get your audience, Egypt &amp; Gulf"
+    },
+    "why.c4.p": {
+      "ar": "أصمم بناءً على ثقافة الجمهور ولهجته وذوقه في كل سوق. الرسالة التي تقنع في السعودية ليست نفسها في مصر، وهذا فرق يظهر في التفاعل.",
+      "en": "I design around each market's culture, dialect and taste. The message that persuades in KSA is not the one that works in Egypt, and that difference shows in engagement."
+    },
+    "why.cta.p": {
+      "ar": "براندك قد يكون التالي في هذا المعرض.",
+      "en": "Your brand could be the next one in this gallery."
+    },
+    "why.cta.btn": {
+      "ar": "ابدأ مشروعك",
+      "en": "Start a project"
+    },
+    "stats.sub": {
+      "ar": "أرقام حقيقية من أعمالي، تتصاعد أثناء تصفحك.",
+      "en": "Real numbers from my work, counting up as you scroll."
+    },
+    "stats.note": {
+      "ar": "أرقام حقيقية من المعرض الحالي، وتُحدَّث مع كل إضافة جديدة.",
+      "en": "Real numbers from the current gallery, updated with every new addition."
+    },
+    "contact.h2": {
+      "ar": "جاهز نطوّر حضور براندك؟",
+      "en": "Ready to grow your brand?"
+    },
+    "contact.p": {
+      "ar": "ابعتلي على واتساب وقولي فكرتك — برد بسرعة ونحدد الباقة المناسبة ليك.",
+      "en": "Message me on WhatsApp with your idea — I reply fast and we pick the package that fits you."
+    },
+    "contact.btn": {
+      "ar": "كلمّني واتساب",
+      "en": "WhatsApp me"
+    },
+    "pricing.sub": {
+      "ar": "باقات شهرية — اختار السوق والباقة اللي تناسبك، والأسعار شاملة كل اللي مكتوب في الباقة.",
+      "en": "Monthly packages — pick your market and plan. Every price includes everything listed in the package."
+    }
+  }
+}
