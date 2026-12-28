@@ -1272,14 +1272,6 @@
       "en": "Face laser · 4 sessions AED 200"
     },
     {
-      "id": "design-64",
-      "project": "p-carousels",
-      "group": 4,
-      "file": "images/design-64.jpg",
-      "ar": "ليزر الرجلين · 4 جلسات 380 درهم",
-      "en": "Full-legs laser · 4 sessions AED 380"
-    },
-    {
       "id": "design-65",
       "project": "p-carousels",
       "group": 4,
@@ -1294,6 +1286,14 @@
       "file": "images/design-66.jpg",
       "ar": "ليزر الذراعين · 4 جلسات 380 درهم",
       "en": "Arms laser · 4 sessions AED 380"
+    },
+    {
+      "id": "design-64",
+      "project": "p-carousels",
+      "group": 4,
+      "file": "images/design-64.jpg",
+      "ar": "ليزر الرجلين · 4 جلسات 380 درهم",
+      "en": "Full-legs laser · 4 sessions AED 380"
     },
     {
       "id": "design-67",
